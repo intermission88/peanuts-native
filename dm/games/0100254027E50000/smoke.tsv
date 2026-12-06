@@ -1,0 +1,10 @@
+# Fresh save: the presses at frames 600 and 900 take the opening prompts, and the "Please select a game mode." screen (Village in the Shade / in the Sunshine) is up by about 45 s
+# with the player sprite under its street lamp. Screenshots only while it is up: by 58 s the screen is black, and later the game is on a map with no further presses
+save	new
+keys	f600:A,f900:A
+secs	60
+quick	60
+reach	2400@50
+window	40	10
+shots	45,50
+hang	20
